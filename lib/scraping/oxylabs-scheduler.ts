@@ -41,7 +41,7 @@ export async function createHourlyHomepageSchedule(url: string): Promise<string>
   const raw = await request("/schedules", {
     method: "POST",
     body: JSON.stringify({
-      cron: "0 * * * *",
+      cron: "0 0 * * *",
       items: [{ source: "universal", url, render: "html" }],
       end_time: "2036-01-01 00:00:00",
     }),
